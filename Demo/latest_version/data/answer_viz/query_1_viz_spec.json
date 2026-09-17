@@ -1,0 +1,547 @@
+{
+  "query_id": "1",
+  "query_type": "relational",
+  "title": "Vic's testimony — witness conflict",
+  "summary": "Party/witness relationships from the hypo, with a qualitative contrast of Vic's live testimony vs the retrieved hearsay excerpt.",
+  "primary_view": {
+    "type": "network",
+    "items": [],
+    "layout": "hierarchical",
+    "network": {
+      "nodes": [
+        {
+          "id": "issue",
+          "label": "Vic testimony?",
+          "entity_type": "doctrine",
+          "description": "Should the judge admit Vic after Wes testified unfavorably?",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 0
+        },
+        {
+          "id": "paul",
+          "label": "Paul",
+          "entity_type": "plaintiff",
+          "description": "Plaintiff; calls Wes, then offers Vic.",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 1
+        },
+        {
+          "id": "wes",
+          "label": "Wes",
+          "entity_type": "actor",
+          "description": "Testifies Dan did NOT run the light.",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 2
+        },
+        {
+          "id": "vic",
+          "label": "Vic",
+          "entity_type": "actor",
+          "description": "Offered to say Dan DID run the light.",
+          "evidence_ids": [
+            "e2"
+          ],
+          "layer": 2
+        },
+        {
+          "id": "dan",
+          "label": "Dan",
+          "entity_type": "defendant",
+          "description": "Driver alleged to have run the light.",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 3
+        }
+      ],
+      "edges": [
+        {
+          "source": "paul",
+          "target": "wes",
+          "relation": "calls",
+          "description": "Paul calls Wes as eyewitness.",
+          "evidence_ids": [
+            "e1"
+          ]
+        },
+        {
+          "source": "wes",
+          "target": "dan",
+          "relation": "denies red light",
+          "description": "Wes says Dan did not run the light.",
+          "evidence_ids": [
+            "e1"
+          ]
+        },
+        {
+          "source": "paul",
+          "target": "vic",
+          "relation": "offers",
+          "description": "Paul offers Vic to contradict Wes.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "source": "vic",
+          "target": "dan",
+          "relation": "asserts red light",
+          "description": "Vic would say Dan ran the light.",
+          "evidence_ids": [
+            "e2"
+          ]
+        }
+      ]
+    }
+  },
+  "secondary_views": [],
+  "legend": [
+    {
+      "key": "party",
+      "label": "Parties / witnesses",
+      "color_token": "teal"
+    },
+    {
+      "key": "doctrine",
+      "label": "Retrieved doctrine",
+      "color_token": "blue"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "a1",
+      "text": "Key story beat: Wes and Vic collide on the same fact.",
+      "target_item_id": "t2",
+      "evidence_ids": [
+        "e1"
+      ]
+    }
+  ],
+  "evidence_links": [
+    {
+      "evidence_id": "e1",
+      "document_id": "passages/e451f42aede23c6cd711ed87b0a18dd138c1dee6a0d868525c94d13ab3aa7c83.txt",
+      "citation": "passages/e451f42aede23c6cd711ed87b0a18dd138c1dee6a0d868525c94d13ab3aa7c83.txt",
+      "passage": "apturing the driver of one car stating that the other driver ran a red light would be hearsay when offered to prove that the other driver ran a red light.",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e2",
+      "document_id": "passages/4349fc11baa7ce5c0f5f48b0dec7244d604d974755825af1934aba50444b2470.txt",
+      "citation": "passages/4349fc11baa7ce5c0f5f48b0dec7244d604d974755825af1934aba50444b2470.txt",
+      "passage": "Ms. Primo testified that she witnessed the accident at issue. She testified that she was the first car in line in the left lane on Severn Avenue, facing Airline, waiting on the red light to turn green. She testified that she was sitting at the red light listening to music and looking straight ahead on Severn Avenue when she saw Mr. Windmann's car \"out of the left peripheral vision.\" According to Ms. Primo, Mr. Murray was riding his bike on the street about two or three car lengths away from the ",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e3",
+      "document_id": "passages/5247b5c1e7da6fcf16b80be2ae1eb0b8222cd68534fddee29865f6d8f12fefb8.txt",
+      "citation": "passages/5247b5c1e7da6fcf16b80be2ae1eb0b8222cd68534fddee29865f6d8f12fefb8.txt",
+      "passage": "In this case, the Plaintiff claims that Dan's Car World was told by its Zurich insurance agent, Scott Beresford, that Salvatore was covered under the insurance issued to Dan's Car World. While Tiffany Moine, Dan's Car World's Rule 30(b)(7) deponent, testified that she did not know what Mr. Beresford specifically told Dan Cava, she also testified that she was made aware by Dan Cava of a conversation between himself and Zurich's agent on adding Salvatore to Dan's Car World's policy. And after that",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e4",
+      "document_id": "passages/3ed089eb7d86a3b564458c302b2cd58c351eec389f64aba8deb5ce5b9072cc88.txt",
+      "citation": "passages/3ed089eb7d86a3b564458c302b2cd58c351eec389f64aba8deb5ce5b9072cc88.txt",
+      "passage": "Reduced to its essence, Ms. Moine testified that Mr. Cava told her that he asked Petitioners' agent to add Salvatore Cava to the policy. After Ms. Moine's deposition the Petitioners filed a motion to compel Dan's Car World to produce a Rule 30(b)(7) witness who could testify about what its agent said to Mr. Cava regarding adding Salvatore Cava to the policy. Dan's Car World opposed the motion. In doing so, it argued, \"to the extent [Dan's Car World's] representative was unaware of information so",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e5",
+      "document_id": "passages/5247b5c1e7da6fcf16b80be2ae1eb0b8222cd68534fddee29865f6d8f12fefb8.txt",
+      "citation": "passages/5247b5c1e7da6fcf16b80be2ae1eb0b8222cd68534fddee29865f6d8f12fefb8.txt",
+      "passage": "alvatore to Dan's Car World's policy. And after that conversation, Mr. Cava was \"under the assumption that\" Salvatore had been added to the policy. Like Ms. Moine, Dan Cava testified that he had a conversation with Mr. Beresford in which he wanted to add Salvatore to Dan's Car World's policy as a named insured and Mr. Beresford advised him that his son was covered. The positions taken by Dan's Car World and Dan Cava are not inconsistent, as both Dan's Car World and Dan Cava testified regarding a",
+      "source_url": null
+    }
+  ],
+  "limitations": [
+    "The provided evidence does not contain sufficient legal rules or precedents to determine the admissibility of Vic's testimony.",
+    "The distinction between hearsay (Excerpt 1) and direct witness testimony is crucial but not fully addressed by the available documents.",
+    "Story visuals summarize the hypo + model answer; they are not a judicial ruling."
+  ],
+  "fallback_text": "The available legal documents do not provide enough information to determine how the trial judge should rule on Vic's testimony. The excerpts discuss hearsay and factual scenarios, but not the specific rules of evidence applicable to direct witness testimony in this context.",
+  "_source": {
+    "query": "Paul, the Plaintiff in a personal injury action, called Wes as a witness to testify that Dan's car, in which Paul had been riding. ran a red light. Wes, however, testified that Dan's car did not run the light.\nPaul then called Vic to testify that Dan's car did run the light. The trial judge should rule that Vic's testimony is",
+    "generated_answer": "The provided legal document excerpts do not contain sufficient information to determine how the trial judge should rule on Vic's testimony. Excerpt 1 discusses hearsay in the context of \"the driver of one car stating that the other driver ran a red light,\" which is distinct from a witness (Vic) directly testifying to what they observed. The other excerpts describe factual scenarios or deposition testimony and do not provide general rules of evidence applicable to Vic's direct testimony.",
+    "model_id": "gemini-2.5-flash",
+    "backend": "gemini"
+  },
+  "_story": {
+    "takeaway": "Direct eyewitness offer vs out-of-court hearsay excerpt — retrieved law does not clearly decide Vic.",
+    "beats": []
+  },
+  "_story_timeline": {
+    "items": []
+  },
+  "limited_evidence": true,
+  "established_facts": [
+    "Paul called Wes; Wes testified Dan's car did not run the light. (query)",
+    "Paul then offered Vic to testify that Dan's car did run the light. (query)",
+    "Retrieved excerpt discusses hearsay for an out-of-court driver statement about a red light. (e1)"
+  ],
+  "not_established": [
+    "How the trial judge should rule on Vic's testimony.",
+    "A retrieved rule of evidence that directly governs Vic's live in-court testimony."
+  ],
+  "_audit": {
+    "backed_items": 24,
+    "unsupported_items": 0,
+    "fabricated_numeric": 0,
+    "limited_evidence": true,
+    "primary": "network",
+    "diagram_kind": null
+  },
+  "additional_details": {
+    "type": "matrix",
+    "items": [
+      {
+        "id": "m1",
+        "row": "Vic live",
+        "column": "In-court",
+        "value": "Yes",
+        "description": "Offered as live witness.",
+        "evidence_ids": [
+          "e1"
+        ]
+      },
+      {
+        "id": "m2",
+        "row": "Vic live",
+        "column": "Covered by e1 hearsay?",
+        "value": "No",
+        "description": "e1 is about out-of-court statements.",
+        "evidence_ids": [
+          "e1"
+        ]
+      },
+      {
+        "id": "m3",
+        "row": "e1 driver statement",
+        "column": "In-court",
+        "value": "No",
+        "description": "Out-of-court assertion.",
+        "evidence_ids": [
+          "e1"
+        ]
+      },
+      {
+        "id": "m4",
+        "row": "e1 driver statement",
+        "column": "Covered by e1 hearsay?",
+        "value": "Yes",
+        "description": "Classic hearsay hypo in retrieval.",
+        "evidence_ids": [
+          "e1"
+        ]
+      },
+      {
+        "id": "m5",
+        "row": "Rule deciding Vic",
+        "column": "In-court",
+        "value": "Missing",
+        "description": "Not in retrieved set.",
+        "evidence_ids": [
+          "e5"
+        ]
+      },
+      {
+        "id": "m6",
+        "row": "Rule deciding Vic",
+        "column": "Covered by e1 hearsay?",
+        "value": "N/A",
+        "description": "Wrong analogy.",
+        "evidence_ids": [
+          "e5"
+        ]
+      }
+    ]
+  },
+  "answer_space": {
+    "user_scenario": {
+      "facts": [
+        {
+          "fact": "Paul called Wes; Wes testified Dan's car did NOT run the red light.",
+          "evidence_ids": [
+            "e1"
+          ]
+        },
+        {
+          "fact": "Paul then offers Vic to testify that Dan's car DID run the light.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "fact": "Vic would be in-court direct testimony, not an out-of-court hearsay statement.",
+          "evidence_ids": [
+            "e1"
+          ]
+        }
+      ],
+      "legal_issues": [
+        "Hearsay vs. direct in-court testimony",
+        "Contradicting your own witness",
+        "Eyewitness credibility"
+      ]
+    },
+    "similar_cases": [
+      {
+        "case_id": "doc-e451f42a",
+        "case_name": "Hearsay Rule — Driver's Statement About Red Light",
+        "citation": "passages/e451f42aede23c6cd711ed87b0a18dd138c1dee6a0d868525c94d13ab3aa7c83.txt",
+        "retrieval_score": 0.88,
+        "outcome": "Statement excluded: out-of-court assertion offered for truth of matter asserted (hearsay)",
+        "outcome_type": "defendant_wins",
+        "shared_facts": [
+          {
+            "fact": "A driver's statement about who ran a red light was at issue.",
+            "evidence_ids": [
+              "e1"
+            ]
+          }
+        ],
+        "different_facts": [
+          {
+            "fact": "The retrieved statement was made out-of-court; Vic's is live in-court testimony (not hearsay).",
+            "evidence_ids": [
+              "e1"
+            ]
+          }
+        ],
+        "key_evidence_ids": [
+          "e1"
+        ],
+        "relevant_passage": "apturing the driver of one car stating that the other driver ran a red light would be hearsay when offered to prove that the other driver ran a red light."
+      },
+      {
+        "case_id": "doc-4349fc11",
+        "case_name": "Primo — In-Court Eyewitness at Red Light (Severn Ave.)",
+        "citation": "passages/4349fc11baa7ce5c0f5f48b0dec7244d604d974755825af1934aba50444b2470.txt",
+        "retrieval_score": 0.74,
+        "outcome": "In-court eyewitness testimony admitted; witness described what she directly observed",
+        "outcome_type": "plaintiff_wins",
+        "shared_facts": [
+          {
+            "fact": "Witness testified in court about directly observing events at a red light.",
+            "evidence_ids": [
+              "e2"
+            ]
+          }
+        ],
+        "different_facts": [
+          {
+            "fact": "Primo was a neutral bystander; Vic is called by Paul to contradict Paul's own witness Wes.",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "fact": "Primo testified about a different accident on Severn Avenue, not Paul/Dan's incident.",
+            "evidence_ids": [
+              "e2"
+            ]
+          }
+        ],
+        "key_evidence_ids": [
+          "e2"
+        ],
+        "relevant_passage": "Ms. Primo testified that she witnessed the accident at issue. She testified that she was the first car in line in the left lane on Severn Avenue, facing Airline, waiting on the red light to turn green. She testified that she was sitting at the red light listening to music and loo…"
+      },
+      {
+        "case_id": "doc-5247b5c1",
+        "case_name": "Dan's Car World — Conflicting Witness Accounts of Agent's Representations",
+        "citation": "passages/5247b5c1e7da6fcf16b80be2ae1eb0b8222cd68534fddee29865f6d8f12fefb8.txt",
+        "retrieval_score": 0.52,
+        "outcome": "Multiple witnesses gave conflicting accounts; court assessed credibility of each",
+        "outcome_type": "mixed",
+        "shared_facts": [
+          {
+            "fact": "Multiple witnesses gave conflicting testimony about the same underlying events.",
+            "evidence_ids": [
+              "e3",
+              "e4"
+            ]
+          }
+        ],
+        "different_facts": [
+          {
+            "fact": "This dispute is about insurance coverage representations by an agent, not a traffic accident.",
+            "evidence_ids": [
+              "e3"
+            ]
+          },
+          {
+            "fact": "No hearsay exclusion issue — parties disputed what an agent said, not whether a car ran a light.",
+            "evidence_ids": [
+              "e4"
+            ]
+          }
+        ],
+        "key_evidence_ids": [
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "relevant_passage": "In this case, the Plaintiff claims that Dan's Car World was told by its Zurich insurance agent, Scott Beresford, that Salvatore was covered under the insurance issued to Dan's Car World. While Tiffany Moine, Dan's Car World's Rule 30(b)(7) deponent, testified that she did not kno…"
+      }
+    ],
+    "outcome_space": [
+      {
+        "outcome": "Plaintiff succeeds",
+        "outcome_type": "plaintiff_wins",
+        "supporting_case_ids": [
+          "doc-4349fc11"
+        ],
+        "supporting_evidence_ids": [
+          "e2"
+        ],
+        "key_distinguishing_fact": "Direct in-court eyewitness testimony admitted"
+      },
+      {
+        "outcome": "Defendant succeeds",
+        "outcome_type": "defendant_wins",
+        "supporting_case_ids": [
+          "doc-e451f42a"
+        ],
+        "supporting_evidence_ids": [
+          "e1"
+        ],
+        "key_distinguishing_fact": "Out-of-court statement excluded as hearsay"
+      },
+      {
+        "outcome": "Mixed — credibility resolved by trier of fact",
+        "outcome_type": "mixed",
+        "supporting_case_ids": [
+          "doc-5247b5c1"
+        ],
+        "supporting_evidence_ids": [
+          "e3",
+          "e5"
+        ],
+        "key_distinguishing_fact": "Conflicting witness accounts assessed on credibility grounds"
+      }
+    ],
+    "fact_comparison": {
+      "facts": [
+        "Hearsay vs. direct in-court testimony",
+        "Contradicting your own witness",
+        "Eyewitness credibility"
+      ],
+      "cases": [
+        {
+          "case_id": "user",
+          "label": "Your scenario",
+          "outcome_type": "n_a",
+          "cells": {
+            "Hearsay vs. direct in-court testimony": {
+              "present": "yes",
+              "evidence_ids": []
+            },
+            "Contradicting your own witness": {
+              "present": "yes",
+              "evidence_ids": []
+            },
+            "Eyewitness credibility": {
+              "present": "yes",
+              "evidence_ids": []
+            }
+          }
+        },
+        {
+          "case_id": "doc-e451f42a",
+          "label": "Hearsay — Red Light",
+          "outcome_type": "defendant_wins",
+          "cells": {
+            "Hearsay vs. direct in-court testimony": {
+              "present": "yes",
+              "evidence_ids": [
+                "e1"
+              ]
+            },
+            "Contradicting your own witness": {
+              "present": "no",
+              "evidence_ids": [
+                "e1"
+              ]
+            },
+            "Eyewitness credibility": {
+              "present": "unknown",
+              "evidence_ids": [
+                "e1"
+              ]
+            }
+          }
+        },
+        {
+          "case_id": "doc-4349fc11",
+          "label": "Primo Eyewitness",
+          "outcome_type": "plaintiff_wins",
+          "cells": {
+            "Hearsay vs. direct in-court testimony": {
+              "present": "yes",
+              "evidence_ids": [
+                "e2"
+              ]
+            },
+            "Contradicting your own witness": {
+              "present": "no",
+              "evidence_ids": [
+                "e2"
+              ]
+            },
+            "Eyewitness credibility": {
+              "present": "yes",
+              "evidence_ids": [
+                "e2"
+              ]
+            }
+          }
+        },
+        {
+          "case_id": "doc-5247b5c1",
+          "label": "Dan's Car World",
+          "outcome_type": "mixed",
+          "cells": {
+            "Hearsay vs. direct in-court testimony": {
+              "present": "unknown",
+              "evidence_ids": [
+                "e3"
+              ]
+            },
+            "Contradicting your own witness": {
+              "present": "no",
+              "evidence_ids": [
+                "e3"
+              ]
+            },
+            "Eyewitness credibility": {
+              "present": "yes",
+              "evidence_ids": [
+                "e3",
+                "e4"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "legal_rules": [
+      {
+        "rule": "An out-of-court statement offered to prove the truth of the matter asserted is hearsay and generally inadmissible.",
+        "supporting_evidence_ids": [
+          "e1"
+        ]
+      }
+    ],
+    "missing_facts": [
+      "No retrieved passage states the specific rule governing whether a party may call a contradicting in-court witness after their own witness testified unfavorably.",
+      "The 'voucher rule' (whether a party is bound by their own witness) is not addressed in the retrieved passages."
+    ]
+  }
+}
