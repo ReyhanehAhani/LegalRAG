@@ -1,0 +1,34 @@
+{
+  "queries": [
+    {
+      "query_id": "1",
+      "title": "Vic's testimony \u2014 witness conflict",
+      "query_type": "relational",
+      "primary": "network"
+    },
+    {
+      "query_id": "2",
+      "title": "Impeaching Vic \u2014 prior conduct after a broad denial",
+      "query_type": "comparison",
+      "primary": "matrix"
+    },
+    {
+      "query_id": "3",
+      "title": "Zemo \u2014 Vic's reputation for veracity",
+      "query_type": "relational",
+      "primary": "network"
+    },
+    {
+      "query_id": "4",
+      "title": "Jim's burglary \u2014 intent at entry",
+      "query_type": "temporal",
+      "primary": "timeline"
+    },
+    {
+      "query_id": "5",
+      "title": "Res ipsa \u2014 chain of control over the tuna",
+      "query_type": "geographic",
+      "primary": "map"
+    }
+  ]
+}

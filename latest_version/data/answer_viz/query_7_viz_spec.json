@@ -1,0 +1,468 @@
+{
+  "query_id": "7",
+  "query_type": "relational",
+  "title": "NDA disclosure obligations — State of Illinois / Vendor",
+  "summary": "Network of permitted and prohibited information flows under the Non-Disclosure Agreement: who the Vendor may or may not share Confidential Information with, and what exceptions apply.",
+  "primary_view": {
+    "type": "network",
+    "items": [],
+    "layout": "hierarchical",
+    "network": {
+      "nodes": [
+        {
+          "id": "state",
+          "label": "State of Illinois\n(Discloser)",
+          "entity_type": "party",
+          "description": "Discloses fiber-optic network route information to Vendor under the NDA.",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 0
+        },
+        {
+          "id": "ci",
+          "label": "Confidential\nInformation",
+          "entity_type": "doctrine",
+          "description": "Specifications, designs, plans, drawings, and business/technical information proprietary to the State.",
+          "evidence_ids": [
+            "e1"
+          ],
+          "layer": 1
+        },
+        {
+          "id": "vendor",
+          "label": "Vendor",
+          "entity_type": "defendant",
+          "description": "Receives CI solely for discussing fiber-optic network data points and paths.",
+          "evidence_ids": [
+            "e1",
+            "e2"
+          ],
+          "layer": 2
+        },
+        {
+          "id": "employees",
+          "label": "Need-to-Know\nEmployees",
+          "entity_type": "actor",
+          "description": "Vendor may share CI only with employees who have a demonstrated need to know and who are bound by the same obligations.",
+          "evidence_ids": [
+            "e2"
+          ],
+          "layer": 3
+        },
+        {
+          "id": "third_parties",
+          "label": "Third Parties\n(Prohibited)",
+          "entity_type": "third_party",
+          "description": "Vendor shall NOT disclose CI to any third party without the State's prior written approval.",
+          "evidence_ids": [
+            "e2"
+          ],
+          "layer": 3
+        },
+        {
+          "id": "exceptions",
+          "label": "Public Domain /\nPrior Knowledge",
+          "entity_type": "actor",
+          "description": "Restrictions do not apply if CI is independently developed, already public, or previously known to Vendor.",
+          "evidence_ids": [
+            "e3"
+          ],
+          "layer": 3
+        }
+      ],
+      "edges": [
+        {
+          "source": "state",
+          "target": "ci",
+          "relation": "discloses",
+          "description": "State shares proprietary fiber-optic network specifications as Confidential Information.",
+          "evidence_ids": [
+            "e1"
+          ]
+        },
+        {
+          "source": "ci",
+          "target": "vendor",
+          "relation": "received by",
+          "description": "Vendor receives CI for a specific limited purpose (fiber project discussions).",
+          "evidence_ids": [
+            "e1"
+          ]
+        },
+        {
+          "source": "vendor",
+          "target": "employees",
+          "relation": "may share (need-to-know)",
+          "description": "Permitted onward sharing only to employees with a need to know, who must be informed of NDA obligations.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "source": "vendor",
+          "target": "third_parties",
+          "relation": "prohibited without approval",
+          "description": "No disclosure to third parties unless the State grants prior written approval.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "source": "ci",
+          "target": "exceptions",
+          "relation": "exceptions apply",
+          "description": "Restrictions do not apply to independently developed, publicly available, or previously known information.",
+          "evidence_ids": [
+            "e3"
+          ]
+        }
+      ]
+    }
+  },
+  "secondary_views": [],
+  "legend": [
+    {
+      "key": "party",
+      "label": "Contracting party",
+      "color_token": "teal"
+    },
+    {
+      "key": "doctrine",
+      "label": "Legal concept / CI",
+      "color_token": "blue"
+    },
+    {
+      "key": "actor",
+      "label": "Permitted recipient",
+      "color_token": "green"
+    },
+    {
+      "key": "third_party",
+      "label": "Prohibited recipient",
+      "color_token": "orange"
+    }
+  ],
+  "annotations": [],
+  "evidence_links": [
+    {
+      "evidence_id": "e1",
+      "document_id": "contractnli/DoiT-ICN-NonDisclosure-Agreement.txt",
+      "citation": "NDA §1 — Purpose & Scope",
+      "passage": "Vendor shall use such CONFIDENTIAL INFORMATION only for the purpose of discussing street level route information for the State's fiber optic network data points and paths with the State's support team in discussions regarding the State's fiber project.",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e2",
+      "document_id": "contractnli/DoiT-ICN-NonDisclosure-Agreement.txt",
+      "citation": "NDA §1 — Disclosure Restrictions",
+      "passage": "Vendor shall restrict disclosure of such CONFIDENTIAL INFORMATION to its employees with a need to know (and advise such employees of the obligations assumed herein), and shall not disclose such CONFIDENTIAL INFORMATION to any third party without prior written approval of the State.",
+      "source_url": null
+    },
+    {
+      "evidence_id": "e3",
+      "document_id": "contractnli/DoiT-ICN-NonDisclosure-Agreement.txt",
+      "citation": "NDA §1 — Exceptions",
+      "passage": "These restrictions on the use or disclosure of CONFIDENTIAL INFORMATION shall not apply to any CONFIDENTIAL INFORMATION: i. which is independently developed by Vendor or is lawfully received free of restriction from another source having the right to so furnish such CONFIDENTIAL INFORMATION; ii. after it has become generally available to the public without breach of this Agreement by Vendor; iii. which, at the time of disclosure to Vendor, was known to Vendor to be free of restriction.",
+      "source_url": null
+    }
+  ],
+  "limitations": [
+    "The NDA does not specify a duration for the confidentiality obligation; the three-year survival clause referenced in some DoiT agreements does not appear in this copy of the text.",
+    "The State's identity is anonymized in the document header; factual background is drawn from the query."
+  ],
+  "fallback_text": "Under the NDA, the Vendor may share Confidential Information only with need-to-know employees and may not disclose it to any third party without prior written approval from the State. Exceptions apply if the information is independently developed, publicly available, or previously known to the Vendor.",
+  "_source": {
+    "query": "Consider the Non-Disclosure Agreement between DoiT and the State of Illinois; Who may the Vendor share Confidential Information with, and what third-party disclosures are prohibited?",
+    "generated_answer": "The Vendor may share Confidential Information only with employees who have a need to know, after advising them of the NDA obligations. Disclosure to any third party requires the State's prior written approval. Restrictions do not apply to information that is independently developed, already public, or was already known to the Vendor at the time of disclosure.",
+    "model_id": "gemini-2.5-flash",
+    "backend": "gemini"
+  },
+  "limited_evidence": false,
+  "_audit": {
+    "backed_items": 14,
+    "unsupported_items": 0,
+    "fabricated_numeric": 0,
+    "limited_evidence": false,
+    "primary": "network",
+    "diagram_kind": "obligation network"
+  },
+  "answer_space": {
+    "user_scenario": {
+      "facts": [
+        {
+          "fact": "The agreement is an NDA between DoiT (Vendor) and the State of Illinois.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "fact": "The Vendor may share Confidential Information with its own employees who have a need to know.",
+          "evidence_ids": [
+            "e2"
+          ]
+        },
+        {
+          "fact": "Third-party disclosure requires prior written approval from the State.",
+          "evidence_ids": [
+            "e2"
+          ]
+        }
+      ],
+      "legal_issues": [
+        "Employee need-to-know disclosure",
+        "Third-party disclosure prohibition",
+        "Exceptions to confidentiality restrictions"
+      ]
+    },
+    "similar_cases": [
+      {
+        "case_id": "doc-doit-e1",
+        "case_name": "Use Restriction — Fiber Optic Route Discussions Only",
+        "citation": "NDA §1 — Purpose & Scope",
+        "retrieval_score": 0.88,
+        "outcome": "Confidential information use restricted to fiber optic route discussions with State support team; no other use permitted",
+        "outcome_type": "n_a",
+        "shared_facts": [
+          {
+            "fact": "The Vendor must use Confidential Information only for the specified permitted purpose.",
+            "evidence_ids": [
+              "e1"
+            ]
+          }
+        ],
+        "different_facts": [
+          {
+            "fact": "This provision restricts the PURPOSE of use; e2 restricts WHO may receive the information.",
+            "evidence_ids": [
+              "e1"
+            ]
+          }
+        ],
+        "key_evidence_ids": [
+          "e1"
+        ],
+        "relevant_passage": "Vendor shall use such CONFIDENTIAL INFORMATION only for the purpose of discussing street level route information for the State's fiber optic network data points and paths with the State's support team in discussions regarding the State's fiber project."
+      },
+      {
+        "case_id": "doc-doit-e2",
+        "case_name": "Disclosure Restriction — Employees Need-to-Know; No Third Parties Without Approval",
+        "citation": "NDA §1 — Disclosure Restrictions",
+        "retrieval_score": 0.96,
+        "outcome": "Disclosure restricted to employees with need-to-know; all third-party disclosure requires prior written approval of the State",
+        "outcome_type": "n_a",
+        "shared_facts": [
+          {
+            "fact": "Vendor may share with employees who need the information to perform the contracted work.",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "fact": "Employees must be informed of the confidentiality obligations.",
+            "evidence_ids": [
+              "e2"
+            ]
+          },
+          {
+            "fact": "No disclosure to any third party without prior written State approval.",
+            "evidence_ids": [
+              "e2"
+            ]
+          }
+        ],
+        "different_facts": [],
+        "key_evidence_ids": [
+          "e2"
+        ],
+        "relevant_passage": "Vendor shall restrict disclosure of such CONFIDENTIAL INFORMATION to its employees with a need to know (and advise such employees of the obligations assumed herein), and shall not disclose such CONFIDENTIAL INFORMATION to any third party without prior written approval of the Stat…"
+      },
+      {
+        "case_id": "doc-doit-e3",
+        "case_name": "Exceptions — Independently Developed, Public Domain, or Legally Required Disclosures",
+        "citation": "NDA §1 — Exceptions",
+        "retrieval_score": 0.8,
+        "outcome": "Confidentiality restrictions do not apply to independently developed information, publicly available information, or information the Vendor is legally required to disclose",
+        "outcome_type": "n_a",
+        "shared_facts": [
+          {
+            "fact": "Exceptions to confidentiality exist for information independently developed, lawfully received from another source, or required by law.",
+            "evidence_ids": [
+              "e3"
+            ]
+          }
+        ],
+        "different_facts": [
+          {
+            "fact": "The exceptions carve out from the general restriction; they do not expand disclosure rights beyond what is excepted.",
+            "evidence_ids": [
+              "e3"
+            ]
+          }
+        ],
+        "key_evidence_ids": [
+          "e3"
+        ],
+        "relevant_passage": "These restrictions on the use or disclosure of CONFIDENTIAL INFORMATION shall not apply to any CONFIDENTIAL INFORMATION: i. which is independently developed by Vendor or is lawfully received free of restriction from another source having the right to so furnish such CONFIDENTIAL …"
+      }
+    ],
+    "outcome_space": [
+      {
+        "outcome": "Disclosure permitted (employee need-to-know)",
+        "outcome_type": "n_a",
+        "supporting_case_ids": [
+          "doc-doit-e2"
+        ],
+        "supporting_evidence_ids": [
+          "e2"
+        ],
+        "key_distinguishing_fact": "Employees with need to know may receive Confidential Information; must be advised of obligations"
+      },
+      {
+        "outcome": "Disclosure restricted (third parties without approval)",
+        "outcome_type": "n_a",
+        "supporting_case_ids": [
+          "doc-doit-e1",
+          "doc-doit-e2"
+        ],
+        "supporting_evidence_ids": [
+          "e1",
+          "e2"
+        ],
+        "key_distinguishing_fact": "Use is purpose-limited; third-party disclosure requires prior written State approval"
+      },
+      {
+        "outcome": "Disclosure permitted (exceptions apply)",
+        "outcome_type": "n_a",
+        "supporting_case_ids": [
+          "doc-doit-e3"
+        ],
+        "supporting_evidence_ids": [
+          "e3"
+        ],
+        "key_distinguishing_fact": "Independently developed, public, or legally required information is exempt from restrictions"
+      }
+    ],
+    "fact_comparison": {
+      "facts": [
+        "Employee need-to-know disclosure",
+        "Third-party disclosure prohibition",
+        "Exceptions to confidentiality restrictions"
+      ],
+      "cases": [
+        {
+          "case_id": "user",
+          "label": "Your query",
+          "outcome_type": "n_a",
+          "cells": {
+            "Employee need-to-know disclosure": {
+              "present": "yes",
+              "evidence_ids": []
+            },
+            "Third-party disclosure prohibition": {
+              "present": "yes",
+              "evidence_ids": []
+            },
+            "Exceptions to confidentiality restrictions": {
+              "present": "unknown",
+              "evidence_ids": []
+            }
+          }
+        },
+        {
+          "case_id": "doc-doit-e1",
+          "label": "Use Restriction",
+          "outcome_type": "n_a",
+          "cells": {
+            "Employee need-to-know disclosure": {
+              "present": "unknown",
+              "evidence_ids": [
+                "e1"
+              ]
+            },
+            "Third-party disclosure prohibition": {
+              "present": "yes",
+              "evidence_ids": [
+                "e1"
+              ]
+            },
+            "Exceptions to confidentiality restrictions": {
+              "present": "no",
+              "evidence_ids": [
+                "e1"
+              ]
+            }
+          }
+        },
+        {
+          "case_id": "doc-doit-e2",
+          "label": "Disclosure Restriction",
+          "outcome_type": "n_a",
+          "cells": {
+            "Employee need-to-know disclosure": {
+              "present": "yes",
+              "evidence_ids": [
+                "e2"
+              ]
+            },
+            "Third-party disclosure prohibition": {
+              "present": "yes",
+              "evidence_ids": [
+                "e2"
+              ]
+            },
+            "Exceptions to confidentiality restrictions": {
+              "present": "no",
+              "evidence_ids": [
+                "e2"
+              ]
+            }
+          }
+        },
+        {
+          "case_id": "doc-doit-e3",
+          "label": "Exceptions Clause",
+          "outcome_type": "n_a",
+          "cells": {
+            "Employee need-to-know disclosure": {
+              "present": "no",
+              "evidence_ids": [
+                "e3"
+              ]
+            },
+            "Third-party disclosure prohibition": {
+              "present": "no",
+              "evidence_ids": [
+                "e3"
+              ]
+            },
+            "Exceptions to confidentiality restrictions": {
+              "present": "yes",
+              "evidence_ids": [
+                "e3"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "legal_rules": [
+      {
+        "rule": "Vendor shall restrict disclosure of CONFIDENTIAL INFORMATION to its employees with a need to know, and shall not disclose to any third party without prior written approval of the State.",
+        "supporting_evidence_ids": [
+          "e2"
+        ]
+      },
+      {
+        "rule": "Vendor shall use CONFIDENTIAL INFORMATION only for the purpose of discussing street level route information for the State's fiber optic network data points and paths.",
+        "supporting_evidence_ids": [
+          "e1"
+        ]
+      }
+    ],
+    "missing_facts": [
+      "The full list of exceptions in e3 is truncated in the retrieved passage; the complete carve-outs are not visible.",
+      "Whether 'advisors' mentioned in e2 alongside employees constitutes permitted third-party disclosure is not elaborated in the retrieved passages."
+    ]
+  }
+}
