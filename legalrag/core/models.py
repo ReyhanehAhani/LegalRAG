@@ -119,6 +119,8 @@ class StructuredQuery(BaseModel):
     citation_filter: str | None = None
     date_from: date | None = None
     date_to: date | None = None
+    # Set from the user profile (not the LLM): match any of these jurisdictions
+    jurisdiction_filter: list[str] | None = None
 
 
 class RetrievedChunk(BaseModel):
@@ -129,12 +131,3 @@ class RetrievedChunk(BaseModel):
     lexical_score: float | None = None
     rerank_score: float | None = None
 
-
-class RAGResponse(BaseModel):
-    """Final answer object returned to the caller."""
-
-    query: str
-    answer: str
-    retrieved_chunks: list[RetrievedChunk] = Field(default_factory=list)
-    router_path: str = ""               # "reranker" | "deep_search"
-    metadata: dict[str, Any] = Field(default_factory=dict)

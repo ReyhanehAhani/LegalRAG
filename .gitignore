@@ -33,3 +33,25 @@ legalbenchrag/
 
 
 logs/queries.log
+
+data/extracted_court_documents/
+data/subset
+
+# Query run logs (keep directory, ignore log files)
+logs/*.log
+.vercel
+
+# CanLegalRAGBench corpus (downloaded from HF Hub) + exploration app runtime data
+data/CanLegalRAGBench/
+data/app/
+
+# OpenSearch snapshot repository (bind-mounted into the container)
+opensearch-snapshots/
+
+# Local dev process logs (uvicorn / ingest / ollama)
+logs/*.out
+# Exploration dev artifacts (scripts/explore_cli.py --out, web smoke test screenshots)
+logs/explore_*.ndjson
+logs/ui-smoke/
+# Exploration traces (legalrag/explore/trace.py)
+logs/explore_traces/
